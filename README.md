@@ -54,5 +54,3 @@ Key columns include:
 3. Open the `.pbix` file (e.g., `Hospital_ER_Dashboard.pbix`) with Power BI Desktop.
 4. Interact with the visuals – use slicers, date filters, and cross‑highlighting.
 5. Publish to Power BI Service (optional) for sharing online.
-
-## 📂 Repository Structure
